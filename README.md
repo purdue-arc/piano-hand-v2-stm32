@@ -1,5 +1,8 @@
 # Piano Hand STM32
 
+<img width="456" height="613" alt="image" src="https://github.com/user-attachments/assets/470831c0-0a22-48a3-8e07-a319feb95256" />
+
+
 [![Firmware CI](https://img.shields.io/badge/firmware-passing-brightgreen.svg)](#)
 [![Python Host CI](https://img.shields.io/badge/host--tests-passing-brightgreen.svg)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
